@@ -1,0 +1,6 @@
+
+Invoice_Number,PO_Number,Supplier,Material,Invoiced_Quantity,Invoice_Amount,Currency
+INV1001,4500070760,Domestic US Supplier 1,Electric Motor,1,1000,USD
+INV1002,4500070761,Global Components Supplier,Steel Components,12,120,USD
+INV1003,4500070762,Industrial Parts Supplier,Bearing Assembly,10,150,USD
+INV1004,4500070763,Mechanical Goods Supplier,Copper Wire,5,500,USD
