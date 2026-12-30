@@ -1,0 +1,6 @@
+
+Material,Plant,Required_Quantity,Available_Stock,Expected_Receipts,Unit
+Electric Motor,Plant 1 US,30,12,5,PC
+Steel Components,Plant 1 US,50,80,10,PC
+Bearing Assembly,Plant 2 US,25,8,5,PC
+Copper Wire,Plant 1 US,40,20,0,KG
