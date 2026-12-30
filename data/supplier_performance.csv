@@ -1,0 +1,6 @@
+
+Supplier,Total_Orders,On_Time_Deliveries,Late_Deliveries,Quality_Issues,Total_Order_Value
+Domestic US Supplier 1,10,9,1,0,10000
+Global Components Supplier,15,10,5,2,25000
+Industrial Parts Supplier,12,11,1,1,18000
+Mechanical Goods Supplier,8,5,3,2,12000
