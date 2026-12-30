@@ -1,0 +1,5 @@
+PO_Number,Supplier,Material,Plant,Quantity,Unit,Net_Price,Currency,Status
+4500070760,Domestic US Supplier 1,Electric Motor,Plant 1 US,1,PC,1000,USD,Approved
+4500070761,Global Components Supplier,Steel Components,Plant 1 US,25,PC,250,USD,Pending
+4500070762,Industrial Parts Supplier,Bearing Assembly,Plant 2 US,10,PC,150,USD,Approved
+4500070763,Mechanical Goods Supplier,Copper Wire,Plant 1 US,5,KG,500,USD,Pending
