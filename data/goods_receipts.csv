@@ -1,0 +1,6 @@
+
+PO_Number,Material,Plant,Ordered_Quantity,Received_Quantity,Unit,GR_Status
+4500070760,Electric Motor,Plant 1 US,1,1,PC,Received
+4500070761,Steel Components,Plant 1 US,25,10,PC,Partial
+4500070762,Bearing Assembly,Plant 2 US,10,10,PC,Received
+4500070763,Copper Wire,Plant 1 US,5,0,KG,Not Received
